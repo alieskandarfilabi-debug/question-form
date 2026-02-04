@@ -1,0 +1,40 @@
+:root {
+  --hunter-green: #3F704D;
+  --bg-light: #eef4ef;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background: var(--bg-light);
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  background: #fff;
+  border: 3px solid var(--hunter-green);
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+button {
+  background: var(--hunter-green);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+textarea, input {
+  width: 100%;
+  margin: 6px 0;
+}
+
+.question {
+  margin-bottom: 20px;
+}
+
+hr {
+  border: 1px dashed var(--hunter-green);
+}
